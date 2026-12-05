@@ -3,7 +3,7 @@ import { SITE } from '../layout.mjs';
 export default {
   key: 'about', path: 'about.html', title: "About ACE-T: developers, clinical sources and contact",
   description: "Meet the ACE-T developers and website maintainer. Read the licence, clinical sources, evidence status, correction process and privacy information.",
-  modified: '2026-11-14',
+  modified: '2026-12-05',
   body: () => `
 <section class="page-hero">
   <div class="wrap">
@@ -66,15 +66,35 @@ export default {
     <div class="card">
       <h2 style="font-size:1.5rem">Editorial approach and corrections</h2>
       <p>The bedside prompts, teaching notes and pilot findings have different sources. The prompts follow the manuscript; the added teaching notes use the clinical guidance linked above. Website edits preserve the wording and scoring of clinical instruments.</p>
-      <p>The site’s content record documents a manuscript check on 23 September 2026. The language and source links were updated on 28 September 2026. Page descriptions, practical use information, the evidence summary and download citation details were updated on 2 October 2026. Contact details were added, and the web address printed on the downloads was changed to theace-t.com, on 8 November 2026. On 14 November 2026 the citation was changed to the medRxiv preprint, the bedside prompts were compared with Table 1 of the preprint, and links to family leaflets and to the TIME bundle were added. The form was labelled version 1.0 and the CC BY 4.0 licence statement was added.</p>
+      <p>The site’s content record documents a manuscript check on 23 September 2026. The language and source links were updated on 28 September 2026. Page descriptions, practical use information, the evidence summary and download citation details were updated on 2 October 2026. Contact details were added, and the web address printed on the downloads was changed to theace-t.com, on 8 November 2026. On 14 November 2026 the citation was changed to the medRxiv preprint, the bedside prompts were compared with Table 1 of the preprint, and links to family leaflets and to the TIME bundle were added. The form was labelled version 1.0 and the CC BY 4.0 licence statement was added. On 5 December 2026 the privacy information was expanded, analytics cookies were limited to 90 days, the keyboard focus indicator was made easier to see, and the phone layout was changed so that the download buttons come before the pictures.</p>
       <p>Source checks and website edits are recorded separately from clinical review. The website update date does not establish a new clinical review or a new instrument version. The form published here is ACE-T version 1.0 (November 2026). Corrections to prompts, scoring or pilot figures are checked against the source manuscript; changes to teaching guidance are checked against the linked clinical guidelines. A published paper will replace the submitted manuscript as the primary evidence source when available.</p>
       <p>The site is maintained by Professor Alasdair MacLullich, University of Edinburgh. To report a content or accessibility problem, email <a href="mailto:${SITE.contact}">${SITE.contact}</a>.</p>
       <p class="mb-0">Please do not send identifiable patient information by email.</p>
     </div>
-    <div class="card">
-      <h2 id="privacy" style="font-size:1.5rem">Accessibility and privacy</h2>
-      <p>The site uses readable text sizes, keyboard-accessible controls, layouts that adapt to phones, a text alternative for every chart, and captions and a transcript for the walkthrough. Animations are reduced if your device asks for reduced motion.</p>
-      <p class="mb-0">Limited Google Analytics is on unless you turn it off. It records visits and interactions such as downloads, using cookies to distinguish visits. Page addresses are sent without query strings, except campaign tags beginning “utm_”, which show which link or post a visit came from. Google Signals and advertising tracking are disabled. A notice on your first visit lets you keep analytics on or turn it off, and you can change your choice at any time through “Analytics preferences” in the footer. Turning analytics off stops measurement and removes this site’s analytics cookies. Your choice is stored on your device. There are no forms or patient data entry. See <a href="https://policies.google.com/privacy" rel="noopener">Google’s privacy policy</a>. The hosting provider, GitHub Pages, may process technical request information; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub’s privacy statement</a>.</p>
+    <div class="card" id="accessibility">
+      <h2 style="font-size:1.5rem">Accessibility</h2>
+      <p class="mb-0">The site uses readable text sizes, keyboard-accessible controls, layouts that adapt to phones, a text alternative for every chart, and captions and a transcript for the walkthrough. Animations are reduced if your device asks for reduced motion.</p>
+    </div>
+    <div class="card" id="privacy">
+      <h2 style="font-size:1.5rem">Privacy</h2>
+      <p>This is a static website with no forms, accounts or patient data entry. Limited Google Analytics is on unless you turn it off.</p>
+      <h3 style="font-size:1.1rem">Who is responsible</h3>
+      <p>Professor Alasdair MacLullich maintains this website and is responsible for its limited use of Google Analytics. For questions about this notice, email <a href="mailto:${SITE.contact}">${SITE.contact}</a>.</p>
+      <h3 style="font-size:1.1rem">Cookies and analytics</h3>
+      <p>Limited Google Analytics (measurement ID G-Z1V76FJWPK) loads when a page opens unless you have turned it off. It is used only to produce statistical information about how the website is used and to improve it. It records page views, including the page address and title, and interactions such as clicks on download links. Google also receives the referring website, approximate location, and browser and device type. Page addresses are sent without query strings, except campaign tags beginning “utm_”, which show which link or post a visit came from. Granular location and device collection, Google Signals, advertising and profiling are disabled.</p>
+      <p>A notice on your first visit lets you keep analytics on or turn it off. You can use the whole website either way, and you can change your choice at any time through “Analytics preferences” in the footer.</p>
+      <ul>
+        <li><code>_ga</code>: a Google Analytics cookie used to distinguish visits. It lasts for no more than 90 days.</li>
+        <li><code>_ga_Z1V76FJWPK</code>: a Google Analytics cookie used to maintain session information. It lasts for no more than 90 days.</li>
+        <li>Your choice is kept in your browser’s local storage, with a marker recording that the 90 day cookie limit has been applied. Both stay until you clear your browser data.</li>
+      </ul>
+      <h3 style="font-size:1.1rem">Basis, retention and choices</h3>
+      <p>For storage and access on your device, this website relies on the statistical purposes exception in the Privacy and Electronic Communications Regulations. For any related personal data processing, the lawful basis is the maintainer’s legitimate interest in understanding and improving this website. You can object free of charge at any time through “Analytics preferences” in the footer. Turning analytics off stops measurement and removes this site’s analytics cookies.</p>
+      <p>Google Analytics retains event and user data for 14 months. Returning to the site does not extend this period. Google may process analytics data outside the United Kingdom and describes the safeguards it uses in <a href="https://support.google.com/analytics/answer/6004245" rel="noopener">Safeguarding your data</a> and its <a href="https://policies.google.com/privacy" rel="noopener">Privacy Policy</a>.</p>
+      <h3 style="font-size:1.1rem">Your rights</h3>
+      <p>You may ask about personal data connected with this website, object to its use, or ask for correction or deletion where those rights apply. Email <a href="mailto:${SITE.contact}">${SITE.contact}</a>. You can also <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">raise a concern with the Information Commissioner’s Office</a>.</p>
+      <h3 style="font-size:1.1rem">Hosting and other websites</h3>
+      <p class="mb-0">The hosting provider, GitHub Pages, may process technical information such as IP addresses and browser details for delivery and security; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub’s privacy statement</a>. Websites linked from this site have their own privacy notices.</p>
     </div>
   </div>
 </section>

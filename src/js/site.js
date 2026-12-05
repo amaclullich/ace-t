@@ -23,11 +23,15 @@
   });
 })();
 
-// Limited Google Analytics, on by default with an opt-out. Turning it off is
-// remembered on the device and removes this site's _ga cookies.
+// Limited Google Analytics, on by default under the UK statistical purposes
+// exception (PECR as amended by the Data (Use and Access) Act 2025), with an
+// opt-out. Turning it off is remembered on the device and removes this site's
+// _ga cookies. The setup matches alasdairmaclullich.com and the4at.com.
 (function () {
   var id = 'G-Z1V76FJWPK';
   var key = 'ace-t-analytics-choice';
+  var cookieDays = 90;
+  var cookieReset = 'ace-t-analytics-cookies-90';
   var panel = document.querySelector('.analytics-choice');
   if (!panel) return;
   var loaded = false;
@@ -40,6 +44,7 @@
     analytics_storage: 'denied', ad_storage: 'denied',
     ad_user_data: 'denied', ad_personalization: 'denied'
   });
+  window.gtag('set', 'ads_data_redaction', true);
   // Drops query strings, except utm_ campaign tags on the page address, so
   // visits from tagged social posts are attributed to the right platform.
   function cleanUrl(value, keepCampaign) {
@@ -75,9 +80,16 @@
     if (!allowed) { removeCookies(); return; }
     if (loaded || location.hostname !== 'theace-t.com') return;
     loaded = true;
+    // Analytics cookies last 90 days and are not renewed on later visits.
+    // Cookies set before this limit was added had a longer life, so they are
+    // removed once and replaced.
+    try {
+      if (!localStorage.getItem(cookieReset)) { removeCookies(); localStorage.setItem(cookieReset, '1'); }
+    } catch (e) {}
     window.gtag('js', new Date());
     window.gtag('config', id, {
       allow_google_signals: false, allow_ad_personalization_signals: false,
+      cookie_expires: cookieDays * 24 * 60 * 60, cookie_update: false,
       page_location: cleanUrl(location.href, true), page_referrer: cleanUrl(document.referrer)
     });
     var tag = document.createElement('script');
@@ -100,15 +112,6 @@
       panel.hidden = false;
       panel.querySelector('[data-analytics="denied"]').focus();
     });
-  });
-  // Counts clicks on the downloadable forms and walkthrough files as their own event,
-  // so the number of downloads can be read without relying on automatic link tracking.
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-    if (!a) return;
-    var m = (a.getAttribute('href') || '').match(/(?:downloads|media)\/([^\/?#]+\.(?:pdf|docx|png|mp3|txt|vtt))$/i);
-    if (!m) return;
-    window.gtag('event', 'ace_t_download', { file_name: m[1], link_page: location.pathname });
   });
   // On by default: analytics runs unless the visitor has turned it off.
   // The notice shows until the visitor makes a choice.

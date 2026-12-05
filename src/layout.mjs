@@ -14,6 +14,9 @@ export const SITE = {
   licence: 'https://creativecommons.org/licenses/by/4.0/',
 };
 
+// Authors of ACE-T in the order given on the paper. Alasdair MacLullich is added from his site-owner entry.
+const COAUTHORS = ['Alexandra Cours', 'Johannes Trabert', 'Maggie Higgins', 'Umar Saleem', 'Elizabeth Sampson', 'Nannette Storr-Street'];
+
 export const NAV = [
   { href: 'tool.html', label: 'The tool', key: 'tool' },
   { href: 'walkthrough.html', label: 'Walkthrough', key: 'walkthrough' },
@@ -31,7 +34,7 @@ export function layout({ key, title, description, path, body, scripts = [], ogIm
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'CreativeWork', '@id': `${SITE.base}/#ace-t`, name: 'ACE-T: initial nursing response to delirium', alternateName: 'ACE-T', description: 'A nursing tool covering Acute Triggers, Patient Experience and Treatment after delirium detection.', url: `${SITE.base}/tool.html`, inLanguage: 'en-GB', isAccessibleForFree: true, keywords: 'delirium, nursing, 4AT, acute care, initial response', audience: { '@type': 'MedicalAudience', audienceType: 'Nurses' }, author: { '@id': ownerId }, isBasedOn: SITE.preprint, version: SITE.version, license: SITE.licence, copyrightYear: 2026 },
+      { '@type': 'CreativeWork', '@id': `${SITE.base}/#ace-t`, name: 'ACE-T: initial nursing response to delirium', alternateName: 'ACE-T', description: 'A nursing tool covering Acute Triggers, Patient Experience and Treatment after delirium detection.', url: `${SITE.base}/tool.html`, inLanguage: 'en-GB', isAccessibleForFree: true, keywords: 'delirium, nursing, 4AT, acute care, initial response', audience: { '@type': 'MedicalAudience', audienceType: 'Nurses' }, author: [...COAUTHORS.map(name => ({ '@type': 'Person', name })), { '@id': ownerId }], isBasedOn: SITE.preprint, version: SITE.version, license: SITE.licence, copyrightYear: 2026 },
       { '@type': 'Person', '@id': ownerId, name: 'Alasdair MacLullich', email: SITE.contact,
         url: 'https://www.alasdairmaclullich.com/', jobTitle: 'Professor of Geriatric Medicine',
         affiliation: { '@type': 'Organization', name: 'University of Edinburgh' },

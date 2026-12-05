@@ -28,3 +28,15 @@ Reviewed 23 September 2026 against the manuscript for submission (7 September 20
   The tool page and the poster use shorter plain English versions of some prompts (the `t` values). The narrated walkthrough says "other communication aids"; the recording is not changed.
 - Added: a link from the leaflet prompt to the printable family leaflets on deliriumsupport.com; a short account of how ACE-T relates to the TIME bundle (Why page), taken from the paper's Methods; an optional "Tell us you are using ACE-T" email link and a translations note (Downloads page); the authors' names on the home page; a count of form downloads in analytics (`ace_t_download` event).
 - Licence and version (added after the co-authors agreed): the form is ACE-T version 1.0 (November 2026), free to use under CC BY 4.0 with no permission needed. The statement is on the About page (#licence), the Downloads page, the footer of every page, the PDF and Word forms, the poster and llms.txt. Adapted versions say what changed and are called "adapted from ACE-T". Keep the prompts unchanged until a new version number is issued.
+
+## 5 December 2026
+
+No clinical wording changed. The 22 prompts, the QDAT, the PDFs, the Word form and the poster are as released on 14 November 2026.
+
+- Analytics brought into line with alasdairmaclullich.com and the4at.com: analytics cookies last 90 days and are not renewed (older cookies are removed once), and the privacy notice on the About page now names who is responsible, the cookies, the legal basis (the statistical purposes exception in PECR, and legitimate interest), the 14 month retention period and visitors' rights. In Google Analytics, user data retention is no longer renewed on each visit and granular location and device collection is off.
+- The `ace_t_download` event added on 14 November was removed. Downloads are counted by Google's automatic `file_download` event, which has run since October and is the key event. It covers the PDF, Word, MP3 and text files. It does not count clicks on the poster PNG or the captions file.
+- Phones: the home page text and buttons now come before the illustration, the download buttons come before the preview pictures, and the analytics notice is smaller.
+- The keyboard focus ring has a dark inner ring as well as the amber one, so that it shows on light and dark surfaces.
+- Downloads page: the translations note no longer asks people to write first, and the poster sizes are given separately for PDF and PNG.
+- Structured data names all seven authors.
+- Added `.github/workflows/check.yml`: rebuilds the site, fails if `docs/` differs from the committed copy, and runs `scripts/check.mjs`.

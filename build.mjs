@@ -42,7 +42,7 @@ fs.writeFileSync(path.join(OUT, 'media/ace-t-walkthrough.vtt'), vtt());
 const size = f => { try { const b = fs.statSync(path.join(OUT, f)).size; return b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.round(b / 1e3)} KB`; } catch { return ''; } };
 const sizes = {
   a4: size('downloads/ACE-T-bedside-tool-A4.pdf'), docx: size('downloads/ACE-T-bedside-tool-editable.docx'),
-  poster: size('downloads/ACE-T-at-a-glance-A4.pdf'), mp3: size('media/ace-t-walkthrough.mp3'),
+  poster: size('downloads/ACE-T-at-a-glance-A4.pdf'), posterPng: size('downloads/ACE-T-at-a-glance.png'), mp3: size('media/ace-t-walkthrough.mp3'),
 };
 
 // Keep "ACE-T" on one line in headings, so a line never ends with "ACE-" and starts with "T".

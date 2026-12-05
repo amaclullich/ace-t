@@ -4,7 +4,7 @@ import { SITE } from '../layout.mjs';
 export default {
   key: 'downloads', path: 'downloads.html', title: "Download ACE-T: delirium nursing tool in PDF and Word",
   description: "Download the ACE-T delirium nursing tool in A4, US Letter and editable Word formats, plus a summary sheet, narration, transcript and captions.",
-  modified: '2026-11-14',
+  modified: '2026-12-05',
   body: ({ sizes }) => `
 <section class="page-hero">
   <div class="wrap">
@@ -38,7 +38,7 @@ export default {
       </article>
       <article class="dl-card">
         <div class="dl-thumb"><img src="assets/thumb-poster.png" alt="Preview of the ACE-T at a glance poster" width="170" height="240" loading="lazy"></div>
-        <span class="dl-meta">PDF and PNG · ${sizes.poster}</span>
+        <span class="dl-meta">PDF ${sizes.poster} · PNG ${sizes.posterPng}</span>
         <h2 class="h-card">ACE-T at a glance</h2>
         <p>A colour poster of the three domains and the four-hour target, for staff rooms, nursing stations and teaching.</p>
         <div class="dl-actions">
@@ -91,7 +91,7 @@ export default {
 
     <div class="card mt-3" id="translations">
       <h2 class="h-card">Translations</h2>
-      <p class="mb-0">ACE-T is in English at present. If you would like to translate it, please <a href="mailto:${SITE.contact}?subject=Translating%20ACE-T">write to us first</a>, so that we can list the translation here. Name the translator or team, keep the three domains and all 22 prompts, and describe any changes you make. Translations are covered by the same <a href="about.html#licence">CC BY 4.0 licence</a>.</p>
+      <p class="mb-0">ACE-T is in English at present. You may translate it without asking permission. Please <a href="mailto:${SITE.contact}?subject=Translating%20ACE-T">tell us if you do</a>, so that we can list the translation here and keep track of versions. Name the translator or team, keep the three domains and all 22 prompts, and describe any changes you make. Translations are covered by the same <a href="about.html#licence">CC BY 4.0 licence</a>.</p>
     </div>
   </div>
 </section>
