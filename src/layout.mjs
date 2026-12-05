@@ -20,8 +20,10 @@ const COAUTHORS = ['Alexandra Cours', 'Johannes Trabert', 'Maggie Higgins', 'Uma
 export const NAV = [
   { href: 'tool.html', label: 'The tool', key: 'tool' },
   { href: 'walkthrough.html', label: 'Walkthrough', key: 'walkthrough' },
+  { href: 'first-four-hours.html', label: 'Case example', key: 'case' },
   { href: 'why-ace-t.html', label: 'Why ACE-T', key: 'why' },
   { href: 'story.html', label: 'The story', key: 'story' },
+  { href: 'faq.html', label: 'FAQ', key: 'faq' },
 ];
 
 export const wordmark = (cls = '') => `<span class="wordmark ${cls}" aria-label="ACE-T"><span class="w-ac">AC</span><span class="w-e">E</span><span class="w-dash">-</span><span class="w-t">T</span></span>`;
@@ -119,6 +121,7 @@ ${body}
         <ul>
           <li><a href="tool.html">The tool</a></li>
           <li><a href="walkthrough.html">Narrated walkthrough</a></li>
+          <li><a href="first-four-hours.html">Case example: the first four hours</a></li>
           <li><a href="downloads.html">PDF and Word downloads</a></li>
           <li><a href="tool.html#qdat">Quick Distress Assessment Tool</a></li>
         </ul>
@@ -128,6 +131,7 @@ ${body}
         <ul>
           <li><a href="why-ace-t.html">Why ACE-T</a></li>
           <li><a href="story.html">How ACE-T was developed</a></li>
+          <li><a href="faq.html">Questions and answers</a></li>
           <li><a href="about.html">About and citation</a></li>
           <li><a href="${SITE.preprint}" rel="noopener">Preprint on medRxiv</a></li>
           <li><button class="analytics-preferences" type="button">Analytics preferences</button></li>

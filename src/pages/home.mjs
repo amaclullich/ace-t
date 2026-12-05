@@ -13,7 +13,7 @@ const examples = {
 export default {
   key: 'home', path: 'index.html', title: "ACE-T: a nursing tool for the first response to delirium",
   description: "ACE-T supports the initial nursing response to delirium. Download the free bedside form, follow the walkthrough and read the early pilot evidence.",
-  modified: '2026-11-14',
+  modified: '2026-12-05',
   body: () => `
 <section class="hero">
   <div class="wrap hero-grid">
@@ -161,6 +161,23 @@ export default {
       <p>Tools for detecting delirium are well established. What a nurse should do in the first hours after a positive screen has been much less clear. ACE-T began in Edinburgh as an attempt to write that response down, and grew into a collaboration between clinicians in the UK, Germany and the United States.</p>
       <p>It was developed by Alexandra Cours, Johannes Trabert, Maggie Higgins, Umar Saleem, Elizabeth Sampson, Nannette Storr-Street and Alasdair MacLullich: nurses and doctors at Stanford, Frankfurt, Edinburgh and London. <a href="story.html#team">The authors and their hospitals</a>.</p>
       <a class="link-arrow" href="story.html">Read the story of ACE-T${icon('arrow')}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight" aria-label="See ACE-T in use and common questions" style="padding-bottom:0">
+  <div class="wrap grid-2">
+    <div class="card">
+      <p class="eyebrow">A case example</p>
+      <h2 class="h-card" style="font-size:1.4rem">The first four hours with one patient</h2>
+      <p>Margaret is 84 and her 4AT score is 7. Follow her nurse through all 22 prompts, from the positive screen to a plan shared with the team and the family.</p>
+      <a class="link-arrow" href="first-four-hours.html">Read the case example${icon('arrow')}</a>
+    </div>
+    <div class="card">
+      <p class="eyebrow">Questions and answers</p>
+      <h2 class="h-card" style="font-size:1.4rem">What nurses and delirium leads ask</h2>
+      <p>What to do after a positive 4AT. Why four hours. What the evidence shows and what it does not. Whether you need permission.</p>
+      <a class="link-arrow" href="faq.html">Read the questions and answers${icon('arrow')}</a>
     </div>
   </div>
 </section>
