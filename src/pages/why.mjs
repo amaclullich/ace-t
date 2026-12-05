@@ -4,7 +4,7 @@ import { bars } from '../art/charts.mjs';
 export default {
   key: 'why', path: 'why-ace-t.html', title: "After a positive delirium screen: why ACE-T was developed",
   description: "Why ACE-T was developed to support early nursing care after a positive delirium screen, and how it relates to the 4AT and clinical assessment.",
-  modified: '2026-11-14',
+  modified: '2026-12-05',
   body: () => `
 <section class="page-hero">
   <div class="wrap">
@@ -22,7 +22,7 @@ export default {
       <div class="card">
         <h3>After delirium is suspected</h3>
         <p>ACE-T supports the initial nursing response after a positive delirium screen or when delirium is suspected clinically. Use the bedside prompts with clinical judgement, your local delirium pathway and medical assessment. Act on urgent concerns at once; the four-hour target is not a reason to wait.</p>
-        <p><a href="tool.html">Read the bedside prompts</a> or <a href="downloads.html">download the form</a>.</p>
+        <p><a href="tool.html">Read the bedside prompts</a>, <a href="first-four-hours.html">follow a case example</a> or <a href="downloads.html">download the form</a>. <a href="faq.html">Questions and answers</a>.</p>
       </div>
       <div class="card">
         <h3>How it relates to the 4AT</h3>

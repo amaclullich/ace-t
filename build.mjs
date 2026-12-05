@@ -13,9 +13,11 @@ import why from './src/pages/why.mjs';
 import story from './src/pages/story.mjs';
 import downloads from './src/pages/downloads.mjs';
 import about from './src/pages/about.mjs';
+import faq from './src/pages/faq.mjs';
+import caseExample from './src/pages/case.mjs';
 
 const OUT = 'docs';
-const pages = [home, tool, walkthrough, why, story, downloads, about];
+const pages = [home, tool, walkthrough, caseExample, why, story, faq, downloads, about];
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
@@ -50,7 +52,7 @@ const keepName = html => html.replace(/<(h[1-3])([^>]*)>([\s\S]*?)<\/\1>/g, (m, 
   `<${tag}${attrs}>${inner.replace(/(^|>)([^<]*)/g, (s, a, text) => a + text.replace(/ACE-T/g, '<span class="nobr">ACE-T</span>'))}</${tag}>`);
 const finish = html => keepName(html.replace(/__CSSV__/g, cssV).replace(/__JSV__/g, jsV));
 for (const p of pages) {
-  const html = layout({ key: p.key, title: p.title, description: p.description, path: p.path, scripts: p.scripts, modified: p.modified, body: p.body({ sizes }) });
+  const html = layout({ key: p.key, title: p.title, description: p.description, path: p.path, scripts: p.scripts, modified: p.modified, head: p.head ? p.head() : '', body: p.body({ sizes }) });
   fs.writeFileSync(path.join(OUT, p.path), finish(html));
 }
 

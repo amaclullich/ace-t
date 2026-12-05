@@ -14,10 +14,22 @@ Licence: free to use, copy, adapt and translate under CC BY 4.0 (https://creativ
 - [Home](https://theace-t.com/): ACE-T supports the initial nursing response to delirium. Download the free bedside form, follow the walkthrough and read the early pilot evidence.
 - [The tool](https://theace-t.com/tool.html): The ACE-T bedside prompts for acute triggers, patient experience and treatment, with explanations, the Quick Distress Assessment Tool (QDAT) and handover.
 - [Narrated walkthrough](https://theace-t.com/walkthrough.html): A narrated walkthrough of ACE-T with bedside examples, captions and a full transcript.
+- [Case example](https://theace-t.com/first-four-hours.html): The first four hours after a positive 4AT, told through one nurse and one patient, with all 22 prompts in use.
+- [Questions and answers](https://theace-t.com/faq.html): Plain answers about what ACE-T is, what to do after a positive 4AT, why four hours, the evidence, permission and how to start on a ward.
 - [Why ACE-T](https://theace-t.com/why-ace-t.html): Why ACE-T was developed to support early nursing care after a positive delirium screen, and how it relates to the 4AT and clinical assessment.
 - [The story](https://theace-t.com/story.html): How nurses and doctors developed ACE-T in Edinburgh, Frankfurt and Stanford, with early pilot results, methods, authors and study limitations.
 - [Downloads](https://theace-t.com/downloads.html): The ACE-T bedside form in A4, US Letter and editable Word formats, plus a summary sheet, narration, transcript and captions.
 - [About](https://theace-t.com/about.html): The developers, clinical sources, evidence status, citation, correction process, contact and privacy information.
+
+## Common questions
+
+- What does ACE-T stand for? The name comes from the three domains: ACute triggers, patient Experience and Treatment.
+- When is it used? After a positive delirium screen (a 4AT score of 4 or more, or a positive result on a local tool), or when delirium is suspected clinically. Clinical assessment is arranged at the same time.
+- What should a nurse do after a positive 4AT? Start the three ACE-T domains together: look for acute triggers, attend to the patient's experience, and start treatment and communication, including documenting "delirium" or "? delirium" with the score and telling the clinical team and the family.
+- Why four hours? It is a practical target for completing, starting or escalating the actions that apply. It is not a safety threshold and was not tested in the pilot. Urgent concerns are acted on immediately.
+- Is it a checklist? It is 22 prompts on one page with tick boxes. It is not an instruction to do every item for every patient.
+- Does it improve patient outcomes? This is not known. The pilot did not measure patient outcomes.
+- Does it need permission or payment? No.
 
 ## Evidence status
 
