@@ -12,7 +12,6 @@ export default {
 <section class="page-hero">
   <div class="wrap page-hero-grid">
     <div>
-      <p class="eyebrow">The bedside tool</p>
       <h1>Using ACE-T in delirium care</h1>
       <p class="lede">You have just done a 4AT, or another delirium screen, and the result is positive. Or you are worried that a patient has delirium. Start ACE-T now, and work through the three domains in parallel.</p>
       <div class="btn-row mt-2 no-print">
@@ -21,7 +20,7 @@ export default {
         <button class="btn btn-ghost" type="button" data-print>${icon('printer')}Print this page</button>
       </div>
       <ul class="toc no-print" aria-label="On this page">
-        ${DOMAINS.map(d => `<li><a href="#${d.id}" data-d="${d.id}"><span class="dot"></span>${d.letter} · ${d.name}</a></li>`).join('')}
+        ${DOMAINS.map(d => `<li><a href="#${d.id}" data-d="${d.id}"><span class="dot"></span>${d.name}</a></li>`).join('')}
         <li><a href="#qdat">Distress score (QDAT)</a></li>
         <li><a href="#after">After the first four hours</a></li>
       </ul>

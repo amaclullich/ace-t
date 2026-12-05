@@ -9,7 +9,6 @@ export default {
   body: () => `
 <section class="page-hero" style="padding-bottom:24px">
   <div class="wrap">
-    <p class="eyebrow">Walkthrough</p>
     <h1>A narrated walkthrough of ACE-T</h1>
     <p class="lede">A narrated walkthrough of every ACE-T prompt, from the positive screen to the shared plan. Press play, or jump to a chapter.</p>
     <div class="walk-meta">
