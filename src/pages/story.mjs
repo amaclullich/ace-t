@@ -11,8 +11,8 @@ const chapter = (n, kicker, id, inner) => `
 
 export default {
   key: 'story', path: 'story.html', title: "ACE-T development and early delirium care pilot evidence",
-  description: "How nurses and doctors developed ACE-T in Edinburgh, Frankfurt and Stanford, with early pilot results, methods, authors and study limitations.",
-  modified: '2026-11-14',
+  description: "How nurses and doctors developed ACE-T in Edinburgh, Frankfurt and Stanford, with early pilot results, methods and authors.",
+  modified: '2026-12-05',
   body: () => `
 <section class="page-hero">
   <div class="wrap page-hero-grid">
@@ -34,13 +34,11 @@ export default {
         <dt><strong>Development and feedback</strong></dt>
         <dd>Fifty-three staff at three hospitals reviewed the provisional tool: 26 nurses, 19 physicians and 8 advanced practice providers. Their comments informed revisions.</dd>
         <dt><strong>Pilot design</strong></dt>
-        <dd>Sixty records were reviewed: 10 before and 10 after introduction at each hospital. Documentation was assessed over 48 hours. This was a small, non-random, unblinded pilot.</dd>
+        <dd>Sixty records were reviewed: 10 before and 10 after introduction at each hospital. Documentation was assessed over 48 hours.</dd>
         <dt><strong>Findings</strong></dt>
-        <dd>Delirium documentation increased at all three sites. Other recorded care actions varied by site; some measures declined. <a href="#results">See all results with denominators and qualifications</a>.</dd>
-        <dt><strong>Limits</strong></dt>
-        <dd>The pilot did not establish improvements in patient outcomes or validate the four-hour target. It did not establish effects on workload or safety. Patients and carers were not involved in the initial development.</dd>
+        <dd>Delirium documentation increased at all three sites. Other recorded care actions varied by site; some measures declined. <a href="#results">See all results with denominators</a>.</dd>
         <dt><strong>Source and status</strong></dt>
-        <dd>The development and pilot paper is available as a <a href="https://www.medrxiv.org/content/10.64898/2026.11.08.26367532v1" rel="noopener">preprint on medRxiv</a>, posted on 9 November 2026. It has not yet been peer reviewed. <a href="about.html#source">Full citation and publication status</a>.</dd>
+        <dd>The development and pilot paper is available as a <a href="https://www.medrxiv.org/content/10.64898/2026.11.08.26367532v1" rel="noopener">preprint on medRxiv</a>, posted on 9 November 2026. <a href="about.html#source">Full citation and publication status</a>.</dd>
       </dl>
     </div>
   </div>
@@ -135,17 +133,7 @@ ${chapter(8, 'Results', 'results', `
     </div>
     <p>Other items were more mixed. Documented distress assessment rose in Stanford (3 of 10 before, 10 of 10 after) and in Frankfurt (4 of 10 to 6 of 10), but fell in Edinburgh (9 of 10 before, 7 of 9 after). Informing the patient or family, and giving a leaflet, varied between sites.</p>
     <p>Vital signs and blood test review were already recorded in almost every Edinburgh and Stanford record before ACE-T. In Frankfurt, the baseline records came from the delirium team rather than the full ward notes, so the low baseline figures there are likely to reflect, at least in part, which records were reviewed.</p>
-    <div class="card mt-2">
-      <h3>What the pilot does not show</h3>
-      <ul class="not-list">
-        <li>Completed ACE-T forms counted as documentation, so changes in care and changes in recording are mixed together.</li>
-        <li>It did not test whether actions were completed within four hours.</li>
-        <li>The samples were small and not random, and the mix of wards changed between the two periods in Edinburgh and Stanford.</li>
-        <li>Reviewers knew which period each record came from, and agreement between reviewers was not tested.</li>
-        <li>It did not measure patient outcomes, safety, staff workload or unintended effects.</li>
-        <li>Patients and family carers were not involved in the first stage of development.</li>
-      </ul>
-    </div>`)}
+    <p class="note">The limits of the pilot are set out on the <a href="about.html#limits">About page</a>.</p>`)}
 
 ${chapter(9, 'Next steps', 'next', `
     <h2>What comes next</h2>

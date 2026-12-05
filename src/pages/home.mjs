@@ -30,7 +30,6 @@ export default {
         <li>${icon('file')}Free PDF and Word versions, with no permission needed</li>
         <li>${icon('pin')}Piloted in Edinburgh, Frankfurt and Stanford</li>
       </ul>
-      <p class="note">Evidence is from an early development pilot. Its effect on patient outcomes has not been established. <a href="story.html#results">Read the results and limitations</a>.</p>
     </div>
     <div class="hero-art">${bedside({ id: 'hero' })}</div>
   </div>
@@ -148,7 +147,7 @@ export default {
       <div class="stat"><div class="stat-num">3 in 4</div><p><strong>staff rated ACE-T easy or very easy to use</strong> (39 of 52), and 41 of 53 rated its steps clear or very clear.</p></div>
       <div class="stat"><div class="stat-num">9–10 of 10</div><p><strong>reviewed records at each hospital documented delirium</strong> after ACE-T was introduced, compared with 0 to 3 of 10 before.</p></div>
     </div>
-    <p class="note">This was an early developmental pilot with small, non-random samples of records. It describes staff views and what was written in the notes. It did not measure patient outcomes. <a href="story.html#results">What the pilot found, and its limits</a>. The paper is available as a <a href="https://www.medrxiv.org/content/10.64898/2026.11.08.26367532v1" rel="noopener">preprint on medRxiv</a>.</p>
+    <p class="note"><a href="story.html#results">Read what the pilot found</a>. The paper is available as a <a href="https://www.medrxiv.org/content/10.64898/2026.11.08.26367532v1" rel="noopener">preprint on medRxiv</a>.</p>
   </div>
 </section>
 

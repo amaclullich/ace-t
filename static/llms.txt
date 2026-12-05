@@ -17,7 +17,7 @@ Licence: free to use, copy, adapt and translate under CC BY 4.0 (https://creativ
 - [Case example](https://theace-t.com/first-four-hours.html): The first four hours after a positive 4AT, told through one nurse and one patient, with all 22 prompts in use.
 - [Questions and answers](https://theace-t.com/faq.html): Plain answers about what ACE-T is, what to do after a positive 4AT, why four hours, the evidence, permission and how to start on a ward.
 - [Why ACE-T](https://theace-t.com/why-ace-t.html): Why ACE-T was developed to support early nursing care after a positive delirium screen, and how it relates to the 4AT and clinical assessment.
-- [The story](https://theace-t.com/story.html): How nurses and doctors developed ACE-T in Edinburgh, Frankfurt and Stanford, with early pilot results, methods, authors and study limitations.
+- [The story](https://theace-t.com/story.html): How nurses and doctors developed ACE-T in Edinburgh, Frankfurt and Stanford, with early pilot results, methods and authors.
 - [Downloads](https://theace-t.com/downloads.html): The ACE-T bedside form in A4, US Letter and editable Word formats, plus a summary sheet, narration, transcript and captions.
 - [About](https://theace-t.com/about.html): The developers, clinical sources, evidence status, citation, correction process, contact and privacy information.
 
@@ -26,11 +26,10 @@ Licence: free to use, copy, adapt and translate under CC BY 4.0 (https://creativ
 - What does ACE-T stand for? The name comes from the three domains: ACute triggers, patient Experience and Treatment.
 - When is it used? After a positive delirium screen (a 4AT score of 4 or more, or a positive result on a local tool), or when delirium is suspected clinically. Clinical assessment is arranged at the same time.
 - What should a nurse do after a positive 4AT? Start the three ACE-T domains together: look for acute triggers, attend to the patient's experience, and start treatment and communication, including documenting "delirium" or "? delirium" with the score and telling the clinical team and the family.
-- Why four hours? It is a practical target for completing, starting or escalating the actions that apply. It is not a safety threshold and was not tested in the pilot. Urgent concerns are acted on immediately.
+- Why four hours? It is a practical target for completing, starting or escalating the actions that apply. It is not a safety threshold. Urgent concerns are acted on immediately.
 - Is it a checklist? It is 22 prompts on one page with tick boxes. It is not an instruction to do every item for every patient.
-- Does it improve patient outcomes? This is not known. The pilot did not measure patient outcomes.
 - Does it need permission or payment? No.
 
-## Evidence status
+## Evidence
 
-ACE-T was developed and piloted across three health systems. The pilot results are reported site by site, with small non-random samples and no patient outcome measures, so they do not show effectiveness. The source is: Cours A, Trabert J, Higgins M, Saleem U, Sampson E, Storr-Street N, MacLullich A. Development and pilot evaluation of ACE-T, a nurse-focused delirium initial-response tool, across three health systems. medRxiv 2026.11.08.26367532 (preprint, not yet peer reviewed). https://www.medrxiv.org/content/10.64898/2026.11.08.26367532v1
+ACE-T was developed and piloted across three health systems. The pilot assessed staff views and clinical documentation. Staff ratings were positive, and delirium was documented more often after ACE-T was introduced at all three hospitals. The limits of the evidence are set out at https://theace-t.com/about.html#evidence. The source is: Cours A, Trabert J, Higgins M, Saleem U, Sampson E, Storr-Street N, MacLullich A. Development and pilot evaluation of ACE-T, a nurse-focused delirium initial-response tool, across three health systems. medRxiv 2026.11.08.26367532 (preprint). https://www.medrxiv.org/content/10.64898/2026.11.08.26367532v1
