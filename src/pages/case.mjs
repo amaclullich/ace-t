@@ -68,7 +68,7 @@ export default {
       </div>
       <div class="card">
         <p class="case-time">The gap</p>
-        <h2 style="font-size:1.6rem">What happens next is often not written down</h2>
+        <h2 style="font-size:1.6rem">Guidelines often do not say what the nurse does next</h2>
         <p>Tools for detecting delirium are well established. Guidelines describe treatment as a package of actions, but most do not say who does what. The few that do still leave out the order and timing of nursing actions in the hours after a positive screen.</p>
         <p>Several studies cited in the ACE-T paper found gaps in escalation and clinical action after a positive screen. Detecting delirium does not ensure that it is documented or escalated.</p>
         <p class="mb-0">ACE-T was written to fill that gap for nurses. Sam takes the one-page form from the folder and starts all three domains. <a href="why-ace-t.html">Why ACE-T was developed</a>.</p>
