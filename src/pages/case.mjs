@@ -50,7 +50,7 @@ export default {
     <p class="lede">One nurse, one patient and the ACE-T form, from a positive 4AT to a plan shared with the team and the family. The example shows all 22 prompts in use, and how a nurse works on the three domains at the same time.</p>
     <ul class="toc" aria-label="On this page">
       <li><a href="#then-what">The gap after the screen</a></li>
-      ${DOMAINS.map(d => `<li><a href="#${d.id}" data-d="${d.id}"><span class="dot"></span>${d.letter} · ${d.name}</a></li>`).join('')}
+      ${DOMAINS.map(d => `<li><a href="#${d.id}" data-d="${d.id}"><span class="dot"></span>${d.name}</a></li>`).join('')}
       <li><a href="#four-hours-on">Four hours on</a></li>
     </ul>
   </div>
@@ -114,7 +114,7 @@ export default {
           <li>In this example every prompt applied. With another patient some will not, and the nurse uses judgement about which to act on.</li>
           <li>Care continues after four hours. The form records what was found, what was done and what is still to do.</li>
         </ul>
-        <p class="mt-1 mb-0"><a class="link-arrow" href="story.html#results">What the pilot found${icon('arrow')}</a></p>
+        <p class="mt-1 mb-0"><a class="link-arrow" href="story.html#results">What the pilot found</a></p>
       </div>
     </section>
 

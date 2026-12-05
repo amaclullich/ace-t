@@ -50,3 +50,10 @@ No clinical wording changed. The 22 prompts, the QDAT, the PDFs, the Word form a
   - Also changed for the same house rule ("set out"): one line on `story.html` and one in `llms.txt` now say "listed".
   - Kept on purpose because they repeat the recorded narration or wording on the Tool and Why pages: "supports a team response", "does not ask nurses to manage delirium alone", "does not instruct you to do every item", "stay with the team members whose role covers them", "It is not a prevention programme".
 - 5 December 2026, asked for by Alasdair MacLullich: on `first-four-hours.html` the heading "What happens next is often not written down" became "Delirium guidelines mostly do not specify who should do what after a positive screen" (his wording). The old heading could be read as saying that nurses do not record what they do. The card under it is unchanged.
+- 5 December 2026, design pass asked for by Alasdair MacLullich, to remove stock template features. Colours, typefaces, illustrations and page layout are unchanged. No wording of the tool changed.
+  - Small labels above headings: 20 removed where the heading already said the same thing. Seven kept because they carry information (For nurses, A case example, Questions and answers on the home card, Transcript, A useful term, Optional score). They are now in ordinary sentence case, with no line in front and no wide letter spacing.
+  - Text links no longer end in an arrow. They are underlined like other links. The two arrows in the "positive screen to shared plan" diagram stay, because they show order.
+  - The lists of points on the home page (6) and the Why page (9) are no longer boxed cards with an icon tile each. Each point has a heading under a teal line.
+  - Shadows removed from ordinary cards and from the main button. The walkthrough player and its preview keep theirs.
+  - Footer column headings, download details and story chapter labels are in sentence case. Middle dots in labels were replaced with commas or removed.
+  - The home page pictures no longer move. The walkthrough player keeps its animation.

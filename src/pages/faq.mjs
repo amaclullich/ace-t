@@ -90,7 +90,6 @@ export default {
   body: () => `
 <section class="page-hero">
   <div class="wrap">
-    <p class="eyebrow">Questions and answers</p>
     <h1>Questions about ACE-T</h1>
     <p class="lede">Plain answers for nurses, delirium leads and anyone deciding whether to use ACE-T. Answers about the tool and its evidence follow the ACE-T paper.</p>
     <ul class="toc" aria-label="On this page">

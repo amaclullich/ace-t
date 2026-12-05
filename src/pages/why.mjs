@@ -8,7 +8,6 @@ export default {
   body: () => `
 <section class="page-hero">
   <div class="wrap">
-    <p class="eyebrow">Why ACE-T</p>
     <h1>Why ACE-T was developed for the first response to delirium</h1>
     <p class="lede">Tools for detecting delirium are well established. What should happen in the first hours after a positive screen, and who should do it, has been far less clearly defined. ACE-T describes the nursing part of that response.</p>
   </div>
@@ -66,7 +65,6 @@ export default {
 <section class="section" aria-labelledby="nurses-h">
   <div class="wrap split">
     <div>
-      <p class="eyebrow">Why nurses</p>
       <h2 id="nurses-h">Nurses are there when the screen is positive</h2>
       <p>In many health systems, nurses carry out most delirium screening. They can respond promptly to a positive screen and involve the rest of the team.</p>
       <p>Nurses also carry much of the ongoing care of a person with delirium: managing interventions, monitoring distress, talking with families and keeping the person safe. Studies reviewed in the ACE-T paper reported gaps in escalation and action after positive screens, and in telling patients and families about the diagnosis. <a href="about.html#source">Source and publication status</a>.</p>
@@ -89,19 +87,18 @@ export default {
 <section class="section section-card" aria-labelledby="gives-h">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Content and use</p>
       <h2 id="gives-h">What the form includes</h2>
     </div>
     <div class="feature-grid">
-      <div class="feature"><div class="feature-icon">${icon('compass')}</div><h3>A clear place to start</h3><p>When the screen is positive, you know what to look at first, on one page, without searching through a long protocol.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('search')}</div><h3>Familiar checks in one list</h3><p>Observations, glucose, bloods, retention, constipation, hydration, nutrition, infection, pain and medicines, all in one list.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('heart')}</div><h3>Attention to the person</h3><p>Distress, agitation, reassurance, sensory aids, the environment and the people who know the patient are part of the response.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('pen')}</div><h3>Delirium in the record</h3><p>Documenting “delirium” or “? delirium” and the score makes it visible to everyone who reads the notes.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('team')}</div><h3>Structured communication</h3><p>The score and findings go to the clinical team, the family is informed, and the plan is discussed with the multidisciplinary team.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('clock')}</div><h3>A shared time frame</h3><p>Four hours to complete, start or escalate what applies, with urgent concerns acted on at once.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('layers')}</div><h3>Works with your screening tool</h3><p>Use it after a positive 4AT, CAM or other locally used tool. Record whichever score your service uses.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('sliders')}</div><h3>Adaptable</h3><p>The editable Word version lets services match local wording, roles and documentation.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('shield')}</div><h3>Clear about scope</h3><p>ACE-T supports nursing judgement and local policy. Use it with medical assessment and care from the wider team.</p></div>
+      <div class="feature"><h3>A clear place to start</h3><p>When the screen is positive, you know what to look at first, on one page, without searching through a long protocol.</p></div>
+      <div class="feature"><h3>Familiar checks in one list</h3><p>Observations, glucose, bloods, retention, constipation, hydration, nutrition, infection, pain and medicines, all in one list.</p></div>
+      <div class="feature"><h3>Attention to the person</h3><p>Distress, agitation, reassurance, sensory aids, the environment and the people who know the patient are part of the response.</p></div>
+      <div class="feature"><h3>Delirium in the record</h3><p>Documenting “delirium” or “? delirium” and the score makes it visible to everyone who reads the notes.</p></div>
+      <div class="feature"><h3>Structured communication</h3><p>The score and findings go to the clinical team, the family is informed, and the plan is discussed with the multidisciplinary team.</p></div>
+      <div class="feature"><h3>A shared time frame</h3><p>Four hours to complete, start or escalate what applies, with urgent concerns acted on at once.</p></div>
+      <div class="feature"><h3>Works with your screening tool</h3><p>Use it after a positive 4AT, CAM or other locally used tool. Record whichever score your service uses.</p></div>
+      <div class="feature"><h3>Adaptable</h3><p>The editable Word version lets services match local wording, roles and documentation.</p></div>
+      <div class="feature"><h3>Clear about scope</h3><p>ACE-T supports nursing judgement and local policy. Use it with medical assessment and care from the wider team.</p></div>
     </div>
   </div>
 </section>
@@ -109,7 +106,6 @@ export default {
 <section class="section" aria-labelledby="said-h">
   <div class="wrap split" style="align-items:start">
     <div>
-      <p class="eyebrow">What staff said</p>
       <h2 id="said-h">Rated clear, usable and helpful</h2>
       <p>Before ACE-T was used with patients, 53 staff at the three pilot hospitals reviewed it: 26 nurses, 19 physicians and 8 advanced practice providers. Most rated it favourably.</p>
       <p>Twenty-one of 52 (40%) found at least one section unclear or difficult, and their comments shaped the version on this site. <a href="story.html#feedback">Read how the feedback changed ACE-T</a>.</p>
@@ -134,12 +130,11 @@ export default {
       <p>ACE-T covers the nursing part of multidomain treatment in the first hours.</p>
     </div>
     <div id="the-4at">
-      <p class="eyebrow">Where the 4AT fits</p>
       <h2>Detect with the 4AT, respond with ACE-T</h2>
       <p>The 4AT is a short bedside test for delirium. Its four items cover <strong>A</strong>lertness, the <strong>A</strong>MT4 (age, date of birth, place and year), <strong>A</strong>ttention (months of the year backwards) and <strong>A</strong>cute change or fluctuating course. Special training is not required, but users need knowledge of delirium.</p>
       <p>A score of 4 or more suggests possible delirium and needs clinical assessment. Scores of 1 to 3 suggest cognitive impairment. A score of 0 makes delirium or moderate to severe cognitive impairment less likely. A low score does not rule out delirium: assess further if the history or clinical findings raise concern. ACE-T can guide the initial nursing response when delirium is suspected.</p>
       <p><a href="https://www.nice.org.uk/guidance/cg103/chapter/Recommendations#assessment-and-diagnosis">NICE recommends the 4AT</a> when indicators of delirium are identified in hospital or long-term care. In critical care, or in the recovery room after surgery, it recommends the CAM-ICU or ICDSC instead.</p>
-      <a class="link-arrow" href="https://www.the4at.com/userguide" rel="noopener">The official 4AT user guide${icon('arrow')}</a>
+      <a class="link-arrow" href="https://www.the4at.com/userguide" rel="noopener">The official 4AT user guide</a>
     </div>
   </div>
 </section>
@@ -147,7 +142,6 @@ export default {
 <section class="section" aria-labelledby="not-h">
   <div class="wrap grid-2" style="align-items:start">
     <div>
-      <p class="eyebrow">Scope</p>
       <h2 id="not-h">What ACE-T does not do</h2>
       <ul class="not-list">
         <li>It does not detect delirium. Use the 4AT or your local screening tool for that.</li>
@@ -161,7 +155,7 @@ export default {
       <h3>Evidence so far</h3>
       <p>ACE-T has been through staged development and a pilot in three hospitals. Staff ratings were positive, and delirium was documented more often after it was introduced at all three sites.</p>
       <p>The authors recommend a prospective feasibility study as the next stage.</p>
-      <a class="link-arrow" href="story.html#results">Pilot results${icon('arrow')}</a>
+      <a class="link-arrow" href="story.html#results">Pilot results</a>
     </div>
   </div>
 </section>

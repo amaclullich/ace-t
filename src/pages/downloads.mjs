@@ -8,7 +8,6 @@ export default {
   body: ({ sizes }) => `
 <section class="page-hero">
   <div class="wrap">
-    <p class="eyebrow">Downloads</p>
     <h1>Download the ACE-T delirium nursing tool</h1>
     <p class="lede">Print the bedside form for the ward, edit the Word version to match your local wording, or put the poster up where staff will see it.</p>
   </div>
@@ -19,7 +18,7 @@ export default {
     <div class="dl-grid">
       <article class="dl-card">
         <div class="dl-thumb"><img src="assets/thumb-bedside-tool.png" alt="Preview of the one-page ACE-T bedside form" width="170" height="240" loading="lazy"></div>
-        <span class="dl-meta">PDF · one page · ${sizes.a4}</span>
+        <span class="dl-meta">PDF, one page, ${sizes.a4}</span>
         <h2 class="h-card">ACE-T bedside form</h2>
         <p>All 22 prompts with tick boxes and space for notes, the four-hour target, the distress score and a signature block. Ready to print.</p>
         <div class="dl-actions">
@@ -29,7 +28,7 @@ export default {
       </article>
       <article class="dl-card">
         <div class="dl-thumb"><img src="assets/thumb-bedside-tool-docx.png" alt="Preview of the editable Word version of the ACE-T form" width="170" height="240" loading="lazy"></div>
-        <span class="dl-meta">Word · editable · ${sizes.docx}</span>
+        <span class="dl-meta">Word, editable, ${sizes.docx}</span>
         <h2 class="h-card">Editable Word version</h2>
         <p>The same form as a Word document, in black and white. Change the screening tool, local escalation route or wording to fit your service.</p>
         <div class="dl-actions">
@@ -38,7 +37,7 @@ export default {
       </article>
       <article class="dl-card">
         <div class="dl-thumb"><img src="assets/thumb-poster.png" alt="Preview of the ACE-T at a glance poster" width="170" height="240" loading="lazy"></div>
-        <span class="dl-meta">PDF ${sizes.poster} · PNG ${sizes.posterPng}</span>
+        <span class="dl-meta">PDF ${sizes.poster}, PNG ${sizes.posterPng}</span>
         <h2 class="h-card">ACE-T at a glance</h2>
         <p>A colour poster of the three domains and the four-hour target, for staff rooms, nursing stations and teaching.</p>
         <div class="dl-actions">
@@ -79,7 +78,7 @@ export default {
       <div class="card" id="family-leaflet">
         <h2 class="h-card">Leaflet for patients and families</h2>
         <p>The form prompts you to offer a delirium information leaflet. If your ward has no leaflet, Delirium Support has free printable ones in A4 and US Letter, including “What is delirium?”.</p>
-        <p class="mb-0"><a class="link-arrow" href="https://deliriumsupport.com/downloads/" rel="noopener">Printable leaflets from Delirium Support${icon('arrow')}</a></p>
+        <p class="mb-0"><a class="link-arrow" href="https://deliriumsupport.com/downloads/" rel="noopener">Printable leaflets from Delirium Support</a></p>
       </div>
       <div class="card" id="tell-us">
         <h2 class="h-card">Tell us you are using ACE-T</h2>

@@ -18,7 +18,7 @@ export default {
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">For nurses · Delirium care</p>
+      <p class="eyebrow">For nurses</p>
       <h1>ACE-T: first steps after a positive delirium screen</h1>
       <p class="lede">ACE-T is a one-page nursing tool for the first hours after delirium is detected. It helps you look for acute triggers, attend to the patient’s experience, and start treatment and communication with the team.</p>
       <div class="btn-row">
@@ -38,7 +38,6 @@ export default {
 <section class="section section-card" aria-labelledby="domains-h">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">The tool</p>
       <h2 id="domains-h">Three domains, started together</h2>
       <p class="lede">ACE-T groups the early nursing response into three domains. You work through them in parallel, using your clinical judgement about which actions apply to the person in front of you.</p>
     </div>
@@ -49,7 +48,7 @@ export default {
         <h3>${d.name}</h3>
         <p class="domain-q">${d.question}</p>
         <ul class="tick-list">${examples[d.id].map(e => `<li>${e}</li>`).join('')}</ul>
-        <a class="link-arrow" href="tool.html#${d.id}">All ${d.items.length} ${d.name} prompts${icon('arrow')}</a>
+        <a class="link-arrow" href="tool.html#${d.id}">All ${d.items.length} ${d.name} prompts</a>
       </article>`).join('')}
     </div>
   </div>
@@ -59,7 +58,6 @@ export default {
   <div class="wrap hours">
     <div class="hours-clock">${fourHourClock({ id: 'home-clock' })}</div>
     <div>
-      <p class="eyebrow" style="color:#9fe0d4">Timing</p>
       <h2 id="hours-h">Aim for four hours</h2>
       <p class="lede" style="color:#cfe0dc">Complete, start or escalate the actions that apply within four hours of the positive screen. Four hours is a practical target for the whole initial response. It is not a safety threshold.</p>
       <div class="hours-points">
@@ -74,7 +72,6 @@ export default {
 <section class="section" aria-labelledby="flow-h">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Where ACE-T fits</p>
       <h2 id="flow-h">From a positive screen to a shared plan</h2>
       <p class="lede">Detection tools such as the 4AT tell you that delirium may be present. ACE-T describes the initial nursing actions, alongside medical assessment and the rest of the team.</p>
     </div>
@@ -86,7 +83,7 @@ export default {
       </div>
       <div class="flow-arrow" aria-hidden="true">${icon('arrow')}</div>
       <div class="flow-step" role="listitem">
-        <span class="flow-num">Step 2 · Start ACE-T</span>
+        <span class="flow-num">Step 2: start ACE-T</span>
         <div class="flow-lanes">
           ${DOMAINS.map(d => `<div class="flow-lane" data-d="${d.id}"><span class="fl-letter">${d.letter}</span><span><strong>${d.name}</strong><span>${d.short}</span></span></div>`).join('')}
         </div>
@@ -109,7 +106,6 @@ export default {
       <span class="teaser-play" aria-hidden="true"><span>${icon('play')}</span></span>
     </a>
     <div>
-      <p class="eyebrow">Walkthrough</p>
       <h2 id="teaser-h">Every prompt, explained in under five minutes</h2>
       <p>A narrated, animated walkthrough of ACE-T at the bedside: what to check, what to ask, what to record and who to tell. It has captions, chapters and a full transcript, so you can use it on the ward, in teaching or on a phone.</p>
       <a class="btn btn-primary mt-1" href="walkthrough.html">${icon('play')}Play the walkthrough</a>
@@ -120,25 +116,23 @@ export default {
 <section class="section" aria-labelledby="benefits-h">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Nursing actions</p>
       <h2 id="benefits-h">What the bedside form includes</h2>
     </div>
     <div class="feature-grid">
-      <div class="feature"><div class="feature-icon">${icon('compass')}</div><h3>A clear place to start</h3><p>The first nursing actions after a positive screen, together on one page.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('search')}</div><h3>Familiar checks, brought together</h3><p>Prompts to assess blood glucose, urinary retention, constipation, hydration and pain appear together on the form.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('heart')}</div><h3>Attention to the person</h3><p>Distress, reassurance, glasses and hearing aids, a calmer space, and the people who know the patient.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('pen')}</div><h3>Delirium made visible</h3><p>Writing “delirium” or “? delirium” and the score in the record means everyone who reads the notes can see it.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('team')}</div><h3>A team response</h3><p>Findings go to the clinical team, the family is informed, and the plan is agreed with the multidisciplinary team.</p></div>
-      <div class="feature"><div class="feature-icon">${icon('sliders')}</div><h3>Fits your setting</h3><p>Use it with the 4AT or your local screening tool. The Word version can be edited to match local wording and policy.</p></div>
+      <div class="feature"><h3>A clear place to start</h3><p>The first nursing actions after a positive screen, together on one page.</p></div>
+      <div class="feature"><h3>Familiar checks, brought together</h3><p>Prompts to assess blood glucose, urinary retention, constipation, hydration and pain appear together on the form.</p></div>
+      <div class="feature"><h3>Attention to the person</h3><p>Distress, reassurance, glasses and hearing aids, a calmer space, and the people who know the patient.</p></div>
+      <div class="feature"><h3>Delirium made visible</h3><p>Writing “delirium” or “? delirium” and the score in the record means everyone who reads the notes can see it.</p></div>
+      <div class="feature"><h3>A team response</h3><p>Findings go to the clinical team, the family is informed, and the plan is agreed with the multidisciplinary team.</p></div>
+      <div class="feature"><h3>Fits your setting</h3><p>Use it with the 4AT or your local screening tool. The Word version can be edited to match local wording and policy.</p></div>
     </div>
-    <p class="mt-2"><a class="link-arrow" href="why-ace-t.html">Read why ACE-T was needed${icon('arrow')}</a></p>
+    <p class="mt-2"><a class="link-arrow" href="why-ace-t.html">Read why ACE-T was needed</a></p>
   </div>
 </section>
 
 <section class="section section-card" aria-labelledby="pilot-h">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">From the pilot</p>
       <h2 id="pilot-h">Piloted in three hospitals</h2>
       <p class="lede">ACE-T was refined with feedback from hospital staff and then introduced at the Royal Infirmary of Edinburgh, AGAPLESION Markus Krankenhaus in Frankfurt, and Stanford Hospital in California.</p>
     </div>
@@ -155,11 +149,10 @@ export default {
   <div class="wrap split">
     <div class="art-frame">${sitesMap({ id: 'home-map' })}</div>
     <div>
-      <p class="eyebrow">The story</p>
       <h2 id="story-h">How ACE-T came to be</h2>
       <p>Tools for detecting delirium are well established. What a nurse should do in the first hours after a positive screen has been much less clear. ACE-T began in Edinburgh as an attempt to write that response down, and grew into a collaboration between clinicians in the UK, Germany and the United States.</p>
       <p>It was developed by Alexandra Cours, Johannes Trabert, Maggie Higgins, Umar Saleem, Elizabeth Sampson, Nannette Storr-Street and Alasdair MacLullich: nurses and doctors at Stanford, Frankfurt, Edinburgh and London. <a href="story.html#team">The authors and their hospitals</a>.</p>
-      <a class="link-arrow" href="story.html">Read the story of ACE-T${icon('arrow')}</a>
+      <a class="link-arrow" href="story.html">Read the story of ACE-T</a>
     </div>
   </div>
 </section>
@@ -170,13 +163,13 @@ export default {
       <p class="eyebrow">A case example</p>
       <h2 class="h-card" style="font-size:1.4rem">The first four hours with one patient</h2>
       <p>Margaret is 84 and her 4AT score is 7. Follow her nurse through all 22 prompts, from the positive screen to a plan shared with the team and the family.</p>
-      <a class="link-arrow" href="first-four-hours.html">Read the case example${icon('arrow')}</a>
+      <a class="link-arrow" href="first-four-hours.html">Read the case example</a>
     </div>
     <div class="card">
       <p class="eyebrow">Questions and answers</p>
       <h2 class="h-card" style="font-size:1.4rem">What nurses and delirium leads ask</h2>
       <p>What to do after a positive 4AT. Why four hours. What the evidence shows and what it does not. Whether you need permission.</p>
-      <a class="link-arrow" href="faq.html">Read the questions and answers${icon('arrow')}</a>
+      <a class="link-arrow" href="faq.html">Read the questions and answers</a>
     </div>
   </div>
 </section>

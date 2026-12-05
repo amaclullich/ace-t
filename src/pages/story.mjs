@@ -17,7 +17,6 @@ export default {
 <section class="page-hero">
   <div class="wrap page-hero-grid">
     <div>
-      <p class="eyebrow">The story</p>
       <h1>How ACE-T was developed and piloted</h1>
       <p class="lede">A one-page nursing tool, drafted by clinicians in three countries, reshaped by feedback from 53 hospital staff, and piloted in Edinburgh, Frankfurt and Stanford. This account follows the ACE-T development and pilot paper.</p>
     </div>

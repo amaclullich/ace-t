@@ -7,7 +7,6 @@ export default {
   body: () => `
 <section class="page-hero">
   <div class="wrap">
-    <p class="eyebrow">About</p>
     <h1>About ACE-T and this website</h1>
     <p class="lede">An educational website for nurses and other healthcare staff about ACE-T, a tool for the first hours after a positive delirium screen.</p>
   </div>
