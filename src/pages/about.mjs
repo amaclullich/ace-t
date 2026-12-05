@@ -75,8 +75,9 @@ export default {
       <h2 style="font-size:1.5rem">Accessibility</h2>
       <p class="mb-0">The site uses readable text sizes, keyboard-accessible controls, layouts that adapt to phones, a text alternative for every chart, and captions and a transcript for the walkthrough. Animations are reduced if your device asks for reduced motion.</p>
     </div>
-    <div class="card" id="privacy">
+    <div class="card" id="privacy" style="grid-column:1 / -1">
       <h2 style="font-size:1.5rem">Privacy</h2>
+      <div class="privacy-cols">
       <p>This is a static website with no forms, accounts or patient data entry. Limited Google Analytics is on unless you turn it off.</p>
       <h3 style="font-size:1.1rem">Who is responsible</h3>
       <p>Professor Alasdair MacLullich maintains this website and is responsible for its limited use of Google Analytics. For questions about this notice, email <a href="mailto:${SITE.contact}">${SITE.contact}</a>.</p>
@@ -95,6 +96,7 @@ export default {
       <p>You may ask about personal data connected with this website, object to its use, or ask for correction or deletion where those rights apply. Email <a href="mailto:${SITE.contact}">${SITE.contact}</a>. You can also <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">raise a concern with the Information Commissioner’s Office</a>.</p>
       <h3 style="font-size:1.1rem">Hosting and other websites</h3>
       <p class="mb-0">The hosting provider, GitHub Pages, may process technical information such as IP addresses and browser details for delivery and security; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub’s privacy statement</a>. Websites linked from this site have their own privacy notices.</p>
+      </div>
     </div>
   </div>
 </section>
