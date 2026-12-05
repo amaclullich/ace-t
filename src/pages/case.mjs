@@ -53,7 +53,6 @@ export default {
       ${DOMAINS.map(d => `<li><a href="#${d.id}" data-d="${d.id}"><span class="dot"></span>${d.letter} · ${d.name}</a></li>`).join('')}
       <li><a href="#four-hours-on">Four hours on</a></li>
     </ul>
-    <p class="note">This case example was written to show how the form is used. The pilot of ACE-T did not measure patient outcomes. <a href="story.html#results">Read what the pilot found</a>.</p>
   </div>
 </section>
 
@@ -115,7 +114,7 @@ export default {
           <li>In this example every prompt applied. With another patient some will not, and the nurse uses judgement about which to act on.</li>
           <li>Care continues after four hours. The form records what was found, what was done and what is still to do.</li>
         </ul>
-        <p class="muted mt-1 mb-0" style="font-size:.93rem">The pilot described staff views and what was written in the notes. It did not test whether ACE-T changes what happens to patients, or whether actions were completed within four hours. <a href="story.html#results">Results and limits</a>.</p>
+        <p class="mt-1 mb-0"><a class="link-arrow" href="story.html#results">What the pilot found${icon('arrow')}</a></p>
       </div>
     </section>
 

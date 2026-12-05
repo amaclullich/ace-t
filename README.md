@@ -12,7 +12,7 @@ Published at **https://theace-t.com/** with GitHub Pages, from `main` / `docs` (
 | The tool | `tool.html` | All 22 prompts from Table 1, each with a short reason, the Quick Distress Assessment Tool, handover |
 | Walkthrough | `walkthrough.html` | Narrated animation (SVG and CSS, synced to the ElevenLabs narration), captions, chapters, clickable transcript |
 | Case example | `first-four-hours.html` | One nurse and one patient through the first four hours, with an entry for each of the 22 prompts |
-| Questions and answers | `faq.html` | 25 plain questions and answers, with FAQ structured data |
+| Questions and answers | `faq.html` | 23 plain questions and answers, with FAQ structured data |
 | Why ACE-T | `why-ace-t.html` | The gap after the screen, benefits for nurses, staff ratings, multidomain treatment, where the 4AT fits |
 | The story | `story.html` | How ACE-T was developed and piloted, told from the paper (medRxiv preprint), with site-level charts |
 | Downloads | `downloads.html` | Bedside form (PDF, A4 and US Letter), editable Word form (monochrome), poster (PDF and PNG) |

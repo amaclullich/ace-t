@@ -34,7 +34,7 @@ export default {
       </div>
       <div class="card">
         <h3>What the evidence supports</h3>
-        <p>A small pilot in Edinburgh, Frankfurt and Stanford assessed staff views and clinical documentation. Patient outcomes and the four-hour target have not been validated by that pilot. <a href="story.html#evidence-summary">Read the methods and limits of the evidence</a>.</p>
+        <p>A pilot in Edinburgh, Frankfurt and Stanford assessed staff views and clinical documentation. Staff ratings were positive, and delirium was documented more often after ACE-T was introduced at all three hospitals. <a href="story.html#evidence-summary">Read the methods and findings</a>.</p>
       </div>
     </div>
     <div class="card mt-2" id="time-bundle">
@@ -113,7 +113,7 @@ export default {
       <h2 id="said-h">Rated clear, usable and helpful</h2>
       <p>Before ACE-T was used with patients, 53 staff at the three pilot hospitals reviewed it: 26 nurses, 19 physicians and 8 advanced practice providers. Most rated it favourably.</p>
       <p>Twenty-one of 52 (40%) found at least one section unclear or difficult, and their comments shaped the version on this site. <a href="story.html#feedback">Read how the feedback changed ACE-T</a>.</p>
-      <p class="note">These ratings describe what staff thought of the tool on paper. They are not measurements of how it performed at the bedside.</p>
+      <p class="note">These ratings describe what staff thought of the tool before it was used with patients.</p>
     </div>
     ${bars({ id: 'survey', title: 'Staff ratings of the provisional tool', rows: [
       { label: 'Easy or very easy to use', n: 39, d: 52 },
@@ -159,9 +159,9 @@ export default {
     </div>
     <div class="card">
       <h3>Evidence so far</h3>
-      <p>ACE-T has been through staged development and a small pilot in three hospitals. Staff ratings were positive, and delirium was documented more often after it was introduced at all three sites.</p>
-      <p>The pilot did not measure patient outcomes, and its samples were small and not random. The authors recommend a prospective feasibility study before testing clinical effectiveness.</p>
-      <a class="link-arrow" href="story.html#results">Pilot results and limitations${icon('arrow')}</a>
+      <p>ACE-T has been through staged development and a pilot in three hospitals. Staff ratings were positive, and delirium was documented more often after it was introduced at all three sites.</p>
+      <p>The authors recommend a prospective feasibility study as the next stage.</p>
+      <a class="link-arrow" href="story.html#results">Pilot results${icon('arrow')}</a>
     </div>
   </div>
 </section>
