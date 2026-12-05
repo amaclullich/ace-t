@@ -1,0 +1,30 @@
+# Rebuilds the site and runs the checks on every push to main and every pull request.
+# The build and the check script need no installed packages.
+name: Site check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild the site
+        run: node build.mjs
+      - name: Fail if docs/ differs from the committed copy
+        run: |
+          changed=$(git status --porcelain -- docs)
+          if [ -n "$changed" ]; then
+            echo "docs/ is out of step with the source. Run 'npm run build' and commit the result."
+            echo "$changed"
+            git diff --stat -- docs
+            exit 1
+          fi
+      - name: Links, anchors, headings and house style
+        run: node scripts/check.mjs

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const OUT = 'docs';
+const BASE = 'https://theace-t.com'; // the site's own absolute addresses are checked as local files
 const pages = fs.readdirSync(OUT).filter(f => f.endsWith('.html'));
 const problems = [];
 const ids = {};
@@ -19,7 +20,8 @@ for (const p of pages) {
   for (const m of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     let u = m[1];
     if (/^(mailto:|data:)/.test(u)) continue;
-    if (/^https?:/.test(u)) { if (!u.startsWith('https://amaclullich.github.io/ace-t')) external.add(u); else continue; continue; }
+    if (u === BASE || u.startsWith(BASE + '/')) u = u.slice(BASE.length + 1) || 'index.html';
+    else if (/^https?:/.test(u)) { external.add(u); continue; }
     const [file, hash] = u.split('#');
     const f = (file.split('?')[0] || p).replace(/^\.\/?$/, 'index.html') || 'index.html';
     const target = f === '' ? p : f;
