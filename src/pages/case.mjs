@@ -32,7 +32,7 @@ const CASE = {
     'Sam writes in the record: “? delirium. 4AT 7 at 10:20.”',
     'At 11:15 Sam gives the doctor the score and her findings: retention, constipation, pain, very little to drink, a new sleeping tablet, and a distress score of 2.',
     'On the phone, Sam tells Fiona that the team think Margaret may have delirium, which is sudden confusion caused by illness, and that a doctor is assessing her.',
-    'When Fiona arrives, Sam gives her the ward’s delirium leaflet and goes through the first page with her.',
+    'When Fiona arrives, Sam gives her the ward’s delirium leaflet and goes through the first page with her. <a href="https://deliriumsupport.com/downloads/">Printable delirium leaflets for patients and families</a> are available from Delirium Support.',
     'At the 13:00 team meeting, Sam, the doctor, the pharmacist and the physiotherapist agree who does what next.',
   ],
 };
@@ -41,7 +41,7 @@ for (const d of DOMAINS) if (CASE[d.id].length !== d.items.length) throw new Err
 export default {
   key: 'case', path: 'first-four-hours.html', title: "The first four hours after a positive 4AT: a case example",
   description: "A case example of the nursing response to delirium: one nurse, one patient and all 22 ACE-T prompts, from a positive 4AT to a shared plan in four hours.",
-  modified: '2026-12-05',
+  modified: '2026-12-06',
   body: () => `
 <section class="page-hero">
   <div class="wrap">
