@@ -50,7 +50,7 @@ const GROUPS = [
       { id: 'paper', q: 'Where is the ACE-T paper?',
         a: `<p>The development and pilot paper is available as a <a href="${SITE.preprint}" rel="noopener">preprint on medRxiv</a>. A link to the published paper will be added when it is available.</p>` },
       { id: 'developers', q: 'Who developed ACE-T?',
-        a: `<p>The idea came from two Edinburgh clinicians: Alasdair MacLullich, a geriatrician at the University of Edinburgh who developed the 4AT, and Maggie Higgins, a nurse in Medicine of the Elderly at the Royal Infirmary of Edinburgh. They drafted the tool with Alexandra Cours of Stanford University School of Medicine and Johannes Trabert of AGAPLESION Markus Krankenhaus in Frankfurt.</p><p>Umar Saleem, Elizabeth Sampson and Nannette Storr-Street are also authors of ACE-T. <a href="story.html#team">The authors and their hospitals</a>.</p>` },
+        a: `<p>The idea came from two Edinburgh clinicians: Alasdair MacLullich, a geriatrician at the University of Edinburgh who is the main author of the 4AT, and Maggie Higgins, a nurse in Medicine of the Elderly at the Royal Infirmary of Edinburgh. They drafted the tool with Alexandra Cours of Stanford University School of Medicine and Johannes Trabert of AGAPLESION Markus Krankenhaus in Frankfurt.</p><p>Umar Saleem, Elizabeth Sampson and Nannette Storr-Street are also authors of ACE-T. <a href="story.html#team">The authors and their hospitals</a>.</p>` },
     ],
   },
   {
