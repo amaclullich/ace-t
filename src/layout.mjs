@@ -151,7 +151,7 @@ ${body}
     <div class="footer-base">
       <span>ACE-T version ${SITE.version} is free to use under <a href="about.html#licence">CC BY 4.0</a>. No permission is needed.</span>
       <span>Content checked against Table 1 of the ACE-T preprint, ${SITE.reviewed}.</span>
-      <span>Maintained by <a href="about.html#ownership">Alasdair MacLullich</a>. Website page updated ${updatedLabel}.</span>
+      <span>Maintained by <a href="about.html#ownership">Alasdair MacLullich</a>. ${modified > "2026-12-15" ? `Website page updated ${updatedLabel}.` : 'Author information updated <time datetime="2026-12-15">15 December 2026</time>.'}</span>
     </div>
   </div>
 </footer>
